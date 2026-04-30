@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | DesiDrip</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- TopNavBar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">DESIDRIP</div>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="collection.html">Collection</a>
+        <a class="nav-link" href="customization.html">Customization</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-action">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button class="nav-action" id="cart-btn">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span class="cart-counter" id="cart-counter">0</span>
+        </button>
+        <button class="nav-action">
+          <span class="material-symbols-outlined">person</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+          <span class="label-caps section-subtitle">Get In Touch</span>
+          <h1 class="h2" style="margin-bottom: var(--spacing-lg);">Reach Out</h1>
+          
+          <form id="contact-form" class="form-standard">
+            <div class="input-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" class="form-input" required>
+            </div>
+            <div class="input-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" class="form-input" required>
+            </div>
+            <div class="input-group">
+              <label for="subject">Subject</label>
+              <select id="subject" class="form-input">
+                <option>General Inquiry</option>
+                <option>Order Status</option>
+                <option>Business/Partnership</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <label for="message">Message</label>
+              <textarea id="message" class="form-input" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <div class="info-card">
+            <h4 class="h4 info-title">General Inquiries</h4>
+            <p class="body-lg info-detail">hello@desidrip.com</p>
+          </div>
+          <div class="info-card">
+            <h4 class="h4 info-title">Studio Flagship</h4>
+            <p class="body-lg info-detail">
+              124 Minimalist Avenue<br>
+              Design District, NY 10001
+            </p>
+          </div>
+          <div class="info-card">
+            <h4 class="h4 info-title">Operating Hours</h4>
+            <p class="body-lg info-detail">
+              Mon - Fri: 10AM - 7PM<br>
+              Sat - Sun: 11AM - 5PM
+            </p>
+          </div>
+          <div class="blob contact-blob"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo">DESIDRIP</div>
+        <p class="footer-desc">Redefining streetwear for the modern professional. Curated, minimalist, and built to last.</p>
+        <div class="social-links">
+          <a class="social-link" href="#"><span class="material-symbols-outlined">share</span></a>
+          <a class="social-link" href="#"><span class="material-symbols-outlined">public</span></a>
+        </div>
+      </div>
+      <div class="footer-links-grid">
+        <div>
+          <h5 class="label-caps footer-col-title">Shop</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="collection.html">Collections</a></li>
+            <li><a class="footer-link" href="#">New Arrivals</a></li>
+            <li><a class="footer-link" href="customization.html">Customization</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="label-caps footer-col-title">Company</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="#">About Us</a></li>
+            <li><a class="footer-link" href="#">Sustainability</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="label-caps footer-col-title">Legal</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="#">Terms of Service</a></li>
+            <li><a class="footer-link" href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span class="footer-copyright">© 2024 DESIDRIP. ALL RIGHTS RESERVED.</span>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="#">Instagram</a>
+        <a class="footer-bottom-link" href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

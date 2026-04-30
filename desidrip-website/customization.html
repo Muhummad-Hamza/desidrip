@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customization | DesiDrip</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- TopNavBar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">DESIDRIP</div>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="collection.html">Collection</a>
+        <a class="nav-link active" href="customization.html">Customization</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-action">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button class="nav-action" id="cart-btn">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span class="cart-counter" id="cart-counter">0</span>
+        </button>
+        <button class="nav-action">
+          <span class="material-symbols-outlined">person</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Customization Layout -->
+  <section class="section customization-layout">
+    <div class="container customization-grid">
+      
+      <!-- Preview Pane (Sticky) -->
+      <div class="custom-preview">
+        <div class="custom-image-wrapper">
+          <img alt="Blank T-Shirt" id="custom-preview-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRivuaNDSFcdYqUYkmjSF074U70-JL_PJ8mGVV7dRfbQ6YLwSjUoSUQiyK8avW-diiTSw3jPxh0eJci8qIhbqun0qfiPDUrG_dyBQBAY-t0rWlYoXBFJdf128009PIKVxeIfJ3aD3e2gGuEm9sl09AOf0_i4ZXpfhZyxLzOk0SGTYV_6Llu3fCZQNiuPV5prxlDzwTTFNgSGFKuD8bUFo98RdeIPRVTEwltzIZ_gQvfgoEc2kB-Aupl33uq0pGiT9roMB3xamMm_b5"/>
+          <div id="custom-text-overlay" class="custom-text-overlay"></div>
+        </div>
+      </div>
+
+      <!-- Controls Pane -->
+      <div class="custom-controls">
+        <span class="label-caps section-subtitle">Tailor Made</span>
+        <h1 class="h2" style="margin-bottom: var(--spacing-lg);">Design Your Own</h1>
+        
+        <form id="customization-form">
+          <div class="custom-group">
+            <h4 class="h4">1. Select Fabric</h4>
+            <div class="custom-options">
+              <label class="custom-radio">
+                <input type="radio" name="fabric" value="organic" checked>
+                <div class="radio-card">
+                  <span class="radio-title">Organic Cotton</span>
+                  <span class="radio-desc">Breathable, lightweight</span>
+                </div>
+              </label>
+              <label class="custom-radio">
+                <input type="radio" name="fabric" value="heavyweight">
+                <div class="radio-card">
+                  <span class="radio-title">Heavyweight</span>
+                  <span class="radio-desc">Structured, 12oz</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="custom-group">
+            <h4 class="h4">2. Colorway</h4>
+            <div class="color-options">
+              <button type="button" class="color-swatch active" style="background-color: #f8f9fa;" data-color="cloud"></button>
+              <button type="button" class="color-swatch" style="background-color: #191c1d;" data-color="nero"></button>
+              <button type="button" class="color-swatch" style="background-color: #717b62;" data-color="moss"></button>
+            </div>
+          </div>
+
+          <div class="custom-group">
+            <h4 class="h4">3. Custom Text</h4>
+            <input type="text" id="custom-text-input" class="form-input" placeholder="Enter text (Max 12 chars)" maxlength="12">
+          </div>
+
+          <div class="custom-summary">
+            <div class="summary-row">
+              <span>Total Price</span>
+              <span class="h3">$120</span>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: var(--spacing-md);">Add to Cart</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo">DESIDRIP</div>
+        <p class="footer-desc">Redefining streetwear for the modern professional. Curated, minimalist, and built to last.</p>
+        <div class="social-links">
+          <a class="social-link" href="#"><span class="material-symbols-outlined">share</span></a>
+          <a class="social-link" href="#"><span class="material-symbols-outlined">public</span></a>
+        </div>
+      </div>
+      <div class="footer-links-grid">
+        <div>
+          <h5 class="label-caps footer-col-title">Shop</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="collection.html">Collections</a></li>
+            <li><a class="footer-link" href="#">New Arrivals</a></li>
+            <li><a class="footer-link" href="customization.html">Customization</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="label-caps footer-col-title">Company</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="#">About Us</a></li>
+            <li><a class="footer-link" href="#">Sustainability</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="label-caps footer-col-title">Legal</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="#">Terms of Service</a></li>
+            <li><a class="footer-link" href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span class="footer-copyright">© 2024 DESIDRIP. ALL RIGHTS RESERVED.</span>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="#">Instagram</a>
+        <a class="footer-bottom-link" href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

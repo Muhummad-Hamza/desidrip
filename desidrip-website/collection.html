@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection | DesiDrip</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- TopNavBar -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-brand">DESIDRIP</div>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="collection.html">Collection</a>
+        <a class="nav-link" href="customization.html">Customization</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-action">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+        <button class="nav-action" id="cart-btn">
+          <span class="material-symbols-outlined">shopping_bag</span>
+          <span class="cart-counter" id="cart-counter">0</span>
+        </button>
+        <button class="nav-action">
+          <span class="material-symbols-outlined">person</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Collection Header -->
+  <section class="section collection-header">
+    <div class="container">
+      <h1 class="h1">Urban Elite Pod</h1>
+      <p class="body-lg collection-desc">The complete drop. Handcrafted with obsession over details.</p>
+    </div>
+  </section>
+
+  <!-- Collection Layout -->
+  <section class="section collection-layout">
+    <div class="container">
+      <div class="collection-grid-container">
+        <!-- Sidebar Filters -->
+        <aside class="collection-sidebar">
+          <div class="filter-group">
+            <h4 class="label-caps filter-title">Category</h4>
+            <div class="filter-options">
+              <label class="filter-option"><input type="checkbox" checked> All Pieces</label>
+              <label class="filter-option"><input type="checkbox"> Outerwear</label>
+              <label class="filter-option"><input type="checkbox"> Tops</label>
+              <label class="filter-option"><input type="checkbox"> Bottoms</label>
+              <label class="filter-option"><input type="checkbox"> Accessories</label>
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4 class="label-caps filter-title">Size</h4>
+            <div class="size-options">
+              <button class="size-btn">XS</button>
+              <button class="size-btn">S</button>
+              <button class="size-btn active">M</button>
+              <button class="size-btn">L</button>
+              <button class="size-btn">XL</button>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="collection-products">
+          <div class="collection-toolbar">
+            <span class="results-count">Showing 4 items</span>
+            <select class="sort-select">
+              <option>Sort by: Featured</option>
+              <option>Newest Arrivals</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+          </div>
+          
+          <div class="products-grid collection-view">
+            <!-- Product 1 -->
+            <div class="product-card">
+              <div class="product-image-container">
+                <img class="product-image" alt="Hoodie" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIZgknXHFf7SwgkJ0Td3WYdOQc9wQRVbBk84JeTCz1YbLJzpwRMLm7HJFCYyep_JHekAkYkA6F22LyDBxbrhKU0vkUZCHJt7MI5Om5o2al6XPoO5Ct0-ahidgtXW3ngDXFheLFUg4hAqzPKHOCh7x99r1dx7SvWgDV4zjY55P5CQWxCK4UlA32NLVIuhMrKe_lttno3zeVXTa4NACLeyXHmcUhzGVvyNjtHO576RIOfJcN0EqvsHD_yG_qe4o2SXPENcztN5g8FR1f"/>
+                <div class="product-overlay"></div>
+                <button class="label-caps quick-add-btn">Quick Add</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h4 class="product-title">Essential Box Tee</h4>
+                  <p class="label-caps product-meta">Cotton Blend / Nero</p>
+                </div>
+                <span class="h3 product-price">$85</span>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+              <div class="product-image-container">
+                <img class="product-image" alt="T-Shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRivuaNDSFcdYqUYkmjSF074U70-JL_PJ8mGVV7dRfbQ6YLwSjUoSUQiyK8avW-diiTSw3jPxh0eJci8qIhbqun0qfiPDUrG_dyBQBAY-t0rWlYoXBFJdf128009PIKVxeIfJ3aD3e2gGuEm9sl09AOf0_i4ZXpfhZyxLzOk0SGTYV_6Llu3fCZQNiuPV5prxlDzwTTFNgSGFKuD8bUFo98RdeIPRVTEwltzIZ_gQvfgoEc2kB-Aupl33uq0pGiT9roMB3xamMm_b5"/>
+                <div class="product-overlay"></div>
+                <div class="label-caps product-badge badge-new">NEW</div>
+                <button class="label-caps quick-add-btn">Quick Add</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h4 class="product-title">Architectural Tee</h4>
+                  <p class="label-caps product-meta">Organic Cotton / Cloud</p>
+                </div>
+                <span class="h3 product-price">$60</span>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+              <div class="product-image-container">
+                <img class="product-image" alt="Jacket" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz17g6vJgo45cAVJv0QKljKd6JYd-VAhnogv-Qpr1H4teOlD0TC3cGq3SYZpO_al06-_aBKC5yyWWOF2PzBb-Zs91IY4OhorrGHatThqBK144dflM31dPwiSurVyUE2KIRAxx7j6YhvvJ3_L26MDjOLzC05ooKchjZD6NEruzhi7qy24A4aBNLYexPRTZVid1JQX3zxF3hQVUeXZd7MHEkK6KooU7rMVqJ5HomgJQtl9fma6GyN7FUbECmyWRpE0_hhNeQt_hJjRtH"/>
+                <div class="product-overlay"></div>
+                <button class="label-caps quick-add-btn">Quick Add</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h4 class="product-title">Utility Shell</h4>
+                  <p class="label-caps product-meta">Nylon Tech / Moss</p>
+                </div>
+                <span class="h3 product-price">$240</span>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+              <div class="product-image-container">
+                <img class="product-image" alt="Pants" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ7s1ZXmJaEtYGjZ8E953ToEI5asYWrDKsJLves17ldV33HeHXpwe9dleRCTSMinMkNvX25q6cnKyoGDJY11TFdXvTt2mRAYRrfxoT-S_cM27wg9JSeLJabVD0cTDfmgK0eQWod3REHcfBnUwqNdNNHACYPMQk_zN6CA2g5rbJBuTZ0kd7Y01q8HI5Kx0LWxBZaT23PpIHiZVod_TxrZTmaPJ-krbxvVLEWEZ8YTW7-PYAaMqIKvjrK42QDkqkyfxWOo1IZ7CoH4Ew"/>
+                <div class="product-overlay"></div>
+                <div class="label-caps product-badge badge-sold">SOLD OUT</div>
+                <button class="label-caps quick-add-btn disabled" disabled>Notify Me</button>
+              </div>
+              <div class="product-info">
+                <div>
+                  <h4 class="product-title">Cargo Pant 01</h4>
+                  <p class="label-caps product-meta">Gabardine / Midnight</p>
+                </div>
+                <span class="h3 product-price">$195</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <div class="footer-logo">DESIDRIP</div>
+        <p class="footer-desc">Redefining streetwear for the modern professional. Curated, minimalist, and built to last.</p>
+        <div class="social-links">
+          <a class="social-link" href="#"><span class="material-symbols-outlined">share</span></a>
+          <a class="social-link" href="#"><span class="material-symbols-outlined">public</span></a>
+        </div>
+      </div>
+      <div class="footer-links-grid">
+        <div>
+          <h5 class="label-caps footer-col-title">Shop</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="collection.html">Collections</a></li>
+            <li><a class="footer-link" href="#">New Arrivals</a></li>
+            <li><a class="footer-link" href="customization.html">Customization</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="label-caps footer-col-title">Company</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="#">About Us</a></li>
+            <li><a class="footer-link" href="#">Sustainability</a></li>
+            <li><a class="footer-link" href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="label-caps footer-col-title">Legal</h5>
+          <ul class="footer-link-list">
+            <li><a class="footer-link" href="#">Terms of Service</a></li>
+            <li><a class="footer-link" href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span class="footer-copyright">© 2024 DESIDRIP. ALL RIGHTS RESERVED.</span>
+      <div class="footer-bottom-links">
+        <a class="footer-bottom-link" href="#">Instagram</a>
+        <a class="footer-bottom-link" href="#">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
